@@ -1,5 +1,5 @@
 # Download
-Get the latest release from the releaseshttps://github.com/mko-x/katoolin/wiki/_new section.
+Get the latest release from the [releases](https://github.com/mko-x/katoolin/releases) section.
 
 `$ wget https://github.com/mko-x/katoolin/releases/download/2.0/katoolin-V2-alpha.zip`
 
