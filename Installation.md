@@ -1,12 +1,13 @@
 # Download
+## Latest
 Get the latest release from the [releases](https://github.com/mko-x/katoolin/releases) section.
 
-`$ wget https://github.com/mko-x/katoolin/releases/download/2.0/katoolin-V2-alpha.zip`
+`$ wget -O - https://github.com/mko-x/katoolin/blob/master/download_latest.sh | bash `
 
 # Extract
 Unzip the release archive to a temporary folder.
 
-`$ unzip katoolin-V2-alpha.zip `
+`$ unzip katoolin.zip `
 
 # Execute Installation-Script
 `$ sudo ./install.sh`
